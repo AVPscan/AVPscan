@@ -1,7 +1,6 @@
 [![Linux musl static +(Cross-Platform)](https://github.com/AVPscan/Fresh/actions/workflows/release.yml/badge.svg)](https://github.com/AVPscan/Fresh/actions/workflows/release.yml)
 
 <div align="center">
-  <h1>AVPscan Ecosystem</h1>
   <p>Инженерная честность. Детерминизм. Свобода от абстракций.</p>
   <p>C11, без POSIX в ядре, без malloc в рантайме, без зависимостей.</p>
 </div>
